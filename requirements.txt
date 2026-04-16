@@ -10,3 +10,4 @@ tensorflow==2.6.0
 keras==2.6.0
 sounddevice==0.4.2
 soundfile==0.10.3.post1
+streamlit==1.45.1
